@@ -1,0 +1,72 @@
+21:29:21 latency watch: /solved cold render 3.114170 s (HTTP 200)
+21:29:26 row b121277-53d2a15436a7.3: batch verdict not on this runner yet, kept for a retry
+21:29:27 row b121680-7c45423d4a0c.3: batch verdict not on this runner yet, kept for a retry
+21:29:28 row b121846-ea820c1e8e1f.3: batch verdict not on this runner yet, kept for a retry
+21:29:29 row b121984-e976bacaea90.3: batch verdict not on this runner yet, kept for a retry
+21:29:30 row b121989-a32bf967776c.3: batch verdict not on this runner yet, kept for a retry
+21:29:31 row b122033-2542198c479e.3: batch verdict not on this runner yet, kept for a retry
+21:29:32 row b122330-3a4218ea2489.3: batch verdict not on this runner yet, kept for a retry
+21:29:33 row b122692-cfc8c863d945.3: batch verdict not on this runner yet, kept for a retry
+21:29:33 row b124232-ddf21381d0c6.3: batch verdict not on this runner yet, kept for a retry
+21:29:34 row b124974-fc6705337c33.3: batch verdict not on this runner yet, kept for a retry
+21:29:34 row b81694-ae95c5c137eb.3: batch verdict not on this runner yet, kept for a retry
+21:29:35 row b87555-096e12c89a8d.3: batch verdict not on this runner yet, kept for a retry
+21:29:35 row b87864-5012daae03c8.3: batch verdict not on this runner yet, kept for a retry
+21:29:36 row b87954-53c1afcbfe60.3: batch verdict not on this runner yet, kept for a retry
+21:29:36 row b88022-988c0a95b503.3: batch verdict not on this runner yet, kept for a retry
+21:29:36 row b88178-44984402c379.3: batch verdict not on this runner yet, kept for a retry
+21:29:37 row b88588-d573d39713f0.3: batch verdict not on this runner yet, kept for a retry
+21:29:37 row b88610-ff2d31a3ffee.3: batch verdict not on this runner yet, kept for a retry
+21:29:37 row b88611-06f1eaf4fbe3.3: batch verdict not on this runner yet, kept for a retry
+21:29:38 row b88932-39a53016deba.3: batch verdict not on this runner yet, kept for a retry
+21:29:38 row b89082-ad3c85a2bd38.3: batch verdict not on this runner yet, kept for a retry
+21:29:38 row b89102-80ec512396ac.3: batch verdict not on this runner yet, kept for a retry
+21:29:39 row b89210-21f62b477f06.3: batch verdict not on this runner yet, kept for a retry
+21:29:39 row b89846-d03f0cf73641.3: batch verdict not on this runner yet, kept for a retry
+22:00:48 #124232 row b124232-ddf21381d0c6.3: batch verdict of 2026-11-29T23:21:38Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:00:48 #124974 row b124974-fc6705337c33.3: batch verdict of 2026-11-29T23:26:16Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:00:49 #81694 row b81694-ae95c5c137eb.3: batch verdict of 2026-11-29T21:55:22Z (run 46310050902) cannot be reloaded on this runner, left to the census for a new check
+22:00:49 #87555 row b87555-096e12c89a8d.3: batch verdict of 2026-11-29T19:30:22Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:00:50 #87864 row b87864-5012daae03c8.3: batch verdict of 2026-11-29T19:27:40Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:00:50 #87954 row b87954-53c1afcbfe60.3: batch verdict of 2026-11-29T19:26:39Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:00:50 #88022 row b88022-988c0a95b503.3: batch verdict of 2026-11-29T19:22:26Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:00:50 #88178 row b88178-44984402c379.3: batch verdict of 2026-11-29T19:22:13Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:25 #88588 row b88588-d573d39713f0.3: batch verdict of 2026-11-29T19:19:21Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:25 #88610 row b88610-ff2d31a3ffee.3: batch verdict of 2026-11-29T19:21:24Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:26 #88611 row b88611-06f1eaf4fbe3.3: batch verdict of 2026-11-29T19:22:02Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:26 #88932 row b88932-39a53016deba.3: batch verdict of 2026-11-29T19:33:36Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:26 #89082 row b89082-ad3c85a2bd38.3: batch verdict of 2026-11-29T19:35:16Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:27 #89102 row b89102-80ec512396ac.3: batch verdict of 2026-11-29T19:31:18Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:27 #89210 row b89210-21f62b477f06.3: batch verdict of 2026-11-29T19:28:26Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:01:27 #89846 row b89846-d03f0cf73641.3: batch verdict of 2026-11-29T19:34:42Z (run 46291867446) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #121277 row b121277-53d2a15436a7.3: batch verdict of 2026-11-29T22:02:46Z (run 46310050902) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #121680 row b121680-7c45423d4a0c.3: batch verdict of 2026-11-29T23:09:13Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #121846 row b121846-ea820c1e8e1f.3: batch verdict of 2026-11-29T23:14:20Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #121984 row b121984-e976bacaea90.3: batch verdict of 2026-11-29T22:48:01Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #121989 row b121989-a32bf967776c.3: batch verdict of 2026-11-29T23:09:08Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:27 #122033 row b122033-2542198c479e.3: batch verdict of 2026-11-29T23:11:06Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:28 #122330 row b122330-3a4218ea2489.3: batch verdict of 2026-11-29T23:19:34Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:02:28 #122692 row b122692-cfc8c863d945.3: batch verdict of 2026-11-29T23:24:48Z (run 46312093485) cannot be reloaded on this runner, left to the census for a new check
+22:29:29 latency watch: /solved cold render 6.601412 s (HTTP 200)
+22:35:29 merger: batch-check request refused
+22:40:29 merger: batch-check request refused
+22:45:31 merger: batch-check request refused
+22:50:41 merger: batch-check request refused
+22:55:41 merger: batch-check request refused
+22:59:37 latency watch: /solved cold render 7.484822 s (HTTP 200)
+23:00:48 merger: batch-check request refused
+23:05:53 merger: batch-check request refused
+23:10:54 merger: batch-check request refused
+23:15:55 merger: batch-check request refused
+23:21:00 merger: batch-check request refused
+23:26:08 merger: batch-check request refused
+23:29:58 latency watch: /solved cold render 5.133407 s (HTTP 200)
+23:31:36 merger: batch-check request refused
+23:36:39 merger: batch-check request refused
+23:41:43 merger: batch-check request refused
+23:46:54 merger: batch-check request refused
+23:52:02 merger: batch-check request refused
+23:57:10 merger: batch-check request refused
+00:00:04 latency watch: /solved cold render 6.063173 s (HTTP 200)
+00:02:19 merger: batch-check request refused
+00:07:33 merger: batch-check request refused
